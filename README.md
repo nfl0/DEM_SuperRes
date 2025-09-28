@@ -1,3 +1,14 @@
+---
+license: mit
+tags:
+- pytorch
+- pytorch-lightning
+- dem
+- super-resolution
+- remote-sensing
+- geospatial
+---
+
 # DEM Super-Resolution
 
 This repository contains a pipeline for generating synthetic high-resolution Digital Elevation Models (DEMs) by super-resolving 30m SRTM data to 10m resolution, fused with Sentinel-2 imagery. The model is trained on high-resolution LiDAR DEM data from McKinley Mine, NM, and applied to generate DEMs for Marrakech, Morocco.
@@ -30,7 +41,7 @@ The model predicts residual corrections to be added to a smoothed SRTM trend, pr
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/DEM_SuperRes.git
+   git clone https://github.com/nfl0/DEM_SuperRes.git
    cd DEM_SuperRes
    ```
 
@@ -82,12 +93,3 @@ The notebook includes checks for:
 - Input data statistics and validity
 - Training fit (MAE/RMSE on validation crops)
 - Output alignment and correlation with SRTM trend
-
-## Citation
-
-If you use this work, please cite the original DeepDEM paper and datasets used.
-
-## License
-
-[Add your license here]</content>
-<parameter name="filePath">/home/besudo/Git/deepdem/DEM_SuperRes/README.md
